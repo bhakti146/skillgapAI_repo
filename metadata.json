@@ -1,0 +1,6 @@
+
+{
+  "name": "SkillGap",
+  "description": "An AI-powered skill gap analyzer that evaluates placement readiness and generates 30-day personalized improvement roadmaps using Gemini AI.",
+  "requestFramePermissions": []
+}
